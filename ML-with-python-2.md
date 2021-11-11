@@ -5,7 +5,7 @@ Definition: The general boundary G, with respect to hypothesis space H and train
 G = { g ∈ H | consistent (g, D) ^ (-∃g' ∈ H)[(g' >₉ g )^ consistent (g', D)]}
 
 Definition: The specific boundary S, with respect to hypothesis space H and training data D, is the set of minimally general (i.e., maximally specific) members of H consistent with D.
-S = { g ∈ H | consistent (s, D) ^ (-∃s' ∈ H)[(s >₉ s' )^ consistent (s', D)]}
+S = { s ∈ H | consistent (s, D) ^ (-∃s' ∈ H)[(s >₉ s' )^ consistent (s', D)]}
 
 
 
